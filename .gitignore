@@ -1,0 +1,43 @@
+# ==========================
+# 🐍 Python & System
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+
+# ==========================
+# 📦 Virtual Environments
+# ==========================
+venv/
+.venv/
+env/
+.env
+
+# ==========================
+# 💻 Editor / IDE (VS Code)
+# ==========================
+.vscode/
+*.swp
+*.swo
+
+# ==========================
+# 📊 Project Data & Models
+# ==========================
+# Ignore datasets (Too large for git)
+data/
+datasets/
+DIV2K/
+Flickr2K/
+
+# Ignore trained models & checkpoints (Large files)
+checkpoints/
+*.pth
+*.pt
+*.onnx
+
+# Ignore training visualization/logs
+visuals/
+logs/
+runs/
